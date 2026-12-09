@@ -1,0 +1,104 @@
+/* Nabz e Faryaad - look and feel.
+   Colours come from the logo: ink (seal), vermilion (the cry / pulse dot), deep teal (the "-e"), warm paper.
+   Rules: warm paper instead of cold grey, small corner radius, thin borders instead of shadows,
+   serif headings (Georgia) like a printed clinic register, one accent colour for "the current thing". */
+
+.root {
+    -fx-font-family: "Segoe UI", "Noto Sans", Arial, sans-serif;
+    -fx-font-size: 13px;
+    -fx-base: #F6F1E7;
+    -fx-background: #F6F1E7;
+    -fx-control-inner-background: #FFFDF8;
+    -fx-accent: #1F5C5A;
+    -fx-focus-color: #1F5C5A;
+    -fx-faint-focus-color: transparent;
+    -fx-text-box-border: #CFC4AE;
+    -fx-text-fill: #1F2A30;
+}
+
+/* ---------- header ---------- */
+.header-bar { -fx-background-color: #FFFDF8; -fx-padding: 8 20 8 16; -fx-border-color: transparent transparent #1F2A30 transparent; -fx-border-width: 0 0 2 0; }
+.header-bar .label { -fx-text-fill: #1F2A30; }
+.header-bar .button { -fx-background-color: transparent; -fx-text-fill: #1F2A30; -fx-border-color: #1F2A30; -fx-border-width: 1; -fx-border-radius: 3; -fx-background-radius: 3; -fx-cursor: hand; -fx-padding: 5 14; }
+.header-bar .button:hover { -fx-background-color: #1F2A30; -fx-text-fill: #FFFDF8; }
+.app-title { -fx-font-family: Georgia, "Times New Roman", serif; -fx-font-size: 20px; -fx-font-weight: bold; -fx-text-fill: #1F2A30; }
+.header-user { -fx-text-fill: #6B6458; }
+
+/* ---------- tabs: flat, the open tab is marked with a vermilion line ---------- */
+.tab-pane > .tab-header-area > .tab-header-background { -fx-background-color: #EFE8D8; }
+.tab-pane > .tab-header-area { -fx-padding: 0 0 0 8; }
+.tab-pane > .tab-header-area > .headers-region > .tab { -fx-background-color: transparent; -fx-background-insets: 0; -fx-background-radius: 0; -fx-border-color: transparent; -fx-padding: 7 16 5 16; }
+.tab-pane > .tab-header-area > .headers-region > .tab:hover { -fx-background-color: #E6DDC9; }
+.tab-pane > .tab-header-area > .headers-region > .tab:selected { -fx-background-color: #F6F1E7; -fx-border-color: transparent transparent #B8322A transparent; -fx-border-width: 0 0 3 0; }
+.tab-pane > .tab-header-area > .headers-region > .tab .tab-label { -fx-text-fill: #6B6458; -fx-font-size: 13px; }
+.tab-pane > .tab-header-area > .headers-region > .tab:selected .tab-label { -fx-text-fill: #1F2A30; -fx-font-weight: bold; }
+.tab-pane:focused > .tab-header-area > .headers-region > .tab:selected .focus-indicator { -fx-border-color: transparent; }
+.tab-pane > .tab-content-area { -fx-background-color: #F6F1E7; }
+
+/* ---------- text ---------- */
+.heading { -fx-font-family: Georgia, "Times New Roman", serif; -fx-font-size: 22px; -fx-font-weight: bold; -fx-text-fill: #1F2A30; }
+.subheading { -fx-text-fill: #6B6458; }
+.card-title { -fx-font-family: Georgia, "Times New Roman", serif; -fx-font-weight: bold; -fx-font-size: 14px; -fx-text-fill: #1F2A30; }
+
+/* ---------- cards: paper with a thin border, no shadow, a small ink mark on the left edge ---------- */
+.card { -fx-background-color: #FFFDF8; -fx-background-radius: 4; -fx-border-color: #DDD3C0 #DDD3C0 #DDD3C0 #1F2A30; -fx-border-width: 1 1 1 3; -fx-border-radius: 4; -fx-padding: 14 16 14 16; }
+
+/* ---------- buttons ---------- */
+.button { -fx-background-color: #FFFDF8; -fx-border-color: #1F2A30; -fx-border-width: 1; -fx-border-radius: 3; -fx-background-radius: 3; -fx-text-fill: #1F2A30; -fx-cursor: hand; -fx-padding: 6 14; }
+.button:hover { -fx-background-color: #EFE8D8; }
+.button:disabled { -fx-opacity: 0.5; }
+.primary { -fx-background-color: #1F5C5A; -fx-border-color: #1F5C5A; -fx-text-fill: #FFFDF8; -fx-font-weight: bold; -fx-background-radius: 3; -fx-border-radius: 3; -fx-cursor: hand; -fx-padding: 7 16; }
+.primary:hover { -fx-background-color: #174846; -fx-border-color: #174846; }
+.primary:disabled { -fx-opacity: 0.5; }
+.danger { -fx-background-color: #B8322A; -fx-border-color: #B8322A; -fx-text-fill: #FFFDF8; -fx-font-weight: bold; -fx-background-radius: 3; -fx-border-radius: 3; -fx-cursor: hand; -fx-padding: 7 16; }
+.danger:hover { -fx-background-color: #8E2620; -fx-border-color: #8E2620; }
+
+/* ---------- inputs ---------- */
+.text-field, .password-field, .text-area, .combo-box-base, .date-picker { -fx-background-radius: 3; -fx-border-radius: 3; }
+.text-field, .password-field, .text-area { -fx-border-color: #CFC4AE; -fx-border-width: 1; -fx-background-color: #FFFDF8; }
+.text-field:focused, .password-field:focused, .text-area:focused { -fx-border-color: #1F5C5A; -fx-border-width: 2; }
+.combo-box-base, .date-picker { -fx-background-color: #FFFDF8; -fx-border-color: #CFC4AE; -fx-border-width: 1; }
+
+/* ---------- messages ---------- */
+.notice { -fx-background-color: #F3E3B5; -fx-text-fill: #5C4600; -fx-padding: 7 16; -fx-max-width: infinity; -fx-border-color: #D9C27A transparent transparent transparent; }
+.big-result { -fx-font-family: Georgia, "Times New Roman", serif; -fx-font-size: 19px; -fx-font-weight: bold; -fx-text-fill: #2F6B4A; }
+.warn-text { -fx-text-fill: #B8322A; -fx-font-weight: bold; }
+.repeat-warning { -fx-text-fill: #B8322A; -fx-font-weight: bold; }
+
+/* ---------- login: dark ink, the paper card carries the logo ---------- */
+.login-background { -fx-background-color: #1F2A30; }
+.login-title { -fx-font-family: Georgia, "Times New Roman", serif; -fx-font-size: 26px; -fx-font-weight: bold; -fx-text-fill: #1F2A30; }
+.login-card { -fx-background-color: #F6F1E7; -fx-background-radius: 4; -fx-border-color: #B8322A transparent transparent transparent; -fx-border-width: 4 0 0 0; -fx-padding: 26 30 24 30; }
+.login-hint { -fx-text-fill: #6B6458; -fx-font-size: 11.5px; }
+
+/* ---------- scrolling ---------- */
+.scroll-pane.edge-to-edge { -fx-background-color: transparent; }
+.scroll-pane.edge-to-edge > .viewport { -fx-background-color: transparent; }
+
+/* ---------- tables: like a printed register ---------- */
+.table-view { -fx-pref-height: 260px; -fx-background-color: #FFFDF8; -fx-border-color: #DDD3C0; -fx-border-width: 1; -fx-table-cell-border-color: #EFE8D8; }
+.table-view .column-header-background { -fx-background-color: #EFE8D8; }
+.table-view .column-header, .table-view .filler { -fx-background-color: #EFE8D8; -fx-size: 30; -fx-border-color: transparent #DDD3C0 #1F2A30 transparent; -fx-border-width: 0 1 1 0; }
+.table-view .column-header .label { -fx-text-fill: #1F2A30; -fx-font-weight: bold; -fx-alignment: center-left; }
+.table-row-cell { -fx-background-color: #FFFDF8; -fx-table-cell-border-color: #EFE8D8; }
+.table-row-cell:odd { -fx-background-color: #FAF6EC; }
+.table-row-cell:hover { -fx-background-color: #F1EADA; }
+.table-row-cell:selected, .table-row-cell:odd:selected { -fx-background-color: #D6E6E2; }
+.table-row-cell:selected .table-cell { -fx-text-fill: #1F2A30; }
+.table-cell { -fx-text-fill: #1F2A30; -fx-padding: 4 8; }
+
+/* ---------- triage levels: signal colours stay the same meaning, only warmer ---------- */
+.level-critical { -fx-text-fill: white; -fx-background-color: #B8322A; -fx-padding: 6 12; -fx-background-radius: 3; -fx-font-weight: bold; -fx-font-size: 16px; }
+.level-high { -fx-text-fill: white; -fx-background-color: #D9822B; -fx-padding: 6 12; -fx-background-radius: 3; -fx-font-weight: bold; -fx-font-size: 16px; }
+.level-medium { -fx-text-fill: #1F2A30; -fx-background-color: #E8C04A; -fx-padding: 6 12; -fx-background-radius: 3; -fx-font-weight: bold; -fx-font-size: 16px; }
+.level-low { -fx-text-fill: white; -fx-background-color: #3E8A5C; -fx-padding: 6 12; -fx-background-radius: 3; -fx-font-weight: bold; -fx-font-size: 16px; }
+
+/* ---------- dashboard ---------- */
+.kpi { -fx-background-color: #FFFDF8; -fx-border-color: #DDD3C0 #DDD3C0 #DDD3C0 #B8322A; -fx-border-width: 1 1 1 3; -fx-border-radius: 4; -fx-background-radius: 4; -fx-padding: 10 14 10 14; }
+.kpi-value { -fx-font-family: Georgia, "Times New Roman", serif; -fx-font-size: 24px; -fx-font-weight: bold; -fx-text-fill: #1F2A30; }
+.kpi-caption { -fx-text-fill: #6B6458; -fx-font-size: 12px; }
+.chart-bar { -fx-bar-fill: #1F5C5A; }
+.chart-plot-background { -fx-background-color: transparent; }
+.chart-vertical-grid-lines { -fx-stroke: transparent; }
+.chart-horizontal-grid-lines { -fx-stroke: #EFE8D8; }
+.axis { -fx-tick-label-fill: #6B6458; }
